@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy Jean Carlos Garnica 👋
 
-<!--
-**jeangarnicaflores/jeangarnicaflores** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingeniero en Computación e Informática** de la Universidad Católica del Norte, Chile.
 
-Here are some ideas to get you started:
+Desarrollo aplicaciones web full stack y me interesan las redes, la infraestructura y el monitoreo de sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experiencia
+- **Desarrollador Full Stack** en Overlimit Technology
+- **Ayudante universitario** en la UCN: Redes de Computadores, Proyecto de Redes, Sistemas Operativos, Electrotecnia y Estadística
+- **Proyecto de título:** gestión de incidencias y monitoreo de endpoints
+
+## Tecnologías
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Backend:** Node.js
+- **Base de datos:** PostgreSQL
+- **Infraestructura y seguridad:** Linux, Wazuh, GLPI
+- **IoT:** ESP32
+
+## Contacto
+[LinkedIn](https://www.linkedin.com/in/jean-carlos-francisco-garnica-flores-6960bb295)
+
+📍 Antofagasta, Chile · Disponible para nuevas oportunidades
